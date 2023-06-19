@@ -18,6 +18,10 @@ import org.bukkit.scheduler.BukkitRunnable;
 
 public class TestAnimation implements Animation {
     @Override
+    String getName() {
+      return "TEST";
+    }
+    @Override
     public void start(Player player, Location location, String c) {
         final Location lAC = location.clone();
         final String winGroup = Case.getRandomGroup(c);
@@ -72,7 +76,7 @@ public class TestAnimation implements Animation {
                     as.remove();
                     this.cancel();
                     Case.listAR.remove(as);
-                    Case.animationEnd(player, lAC);
+                    Case.animationEnd(c, getName(), player, lAC);
                 }
 
                 ++this.i;
