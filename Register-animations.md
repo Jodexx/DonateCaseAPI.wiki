@@ -42,14 +42,6 @@ public class TestAnimation implements Animation {
             public void run() {
                 Material material;
                 ItemStack winItem = new ItemStack(Material.TNT);
-                lAC.getWorld().spawnParticle(Particle.FALLING_LAVA, rain1, 1);
-                lAC.getWorld().spawnParticle(Particle.FALLING_LAVA, rain2, 1);
-                lAC.getWorld().spawnParticle(Particle.FALLING_LAVA, rain3, 1);
-                lAC.getWorld().spawnParticle(Particle.FALLING_LAVA, rain4, 1);
-                lAC.getWorld().spawnParticle(Particle.CLOUD, cloud1, 0);
-                lAC.getWorld().spawnParticle(Particle.CLOUD, cloud2, 0);
-                lAC.getWorld().spawnParticle(Particle.CLOUD, cloud3, 0);
-                lAC.getWorld().spawnParticle(Particle.CLOUD, cloud4, 0);
                 Location las = as.getLocation().clone();
                 las.setYaw(las.getYaw() + 20.0F);
                 as.teleport(las);
