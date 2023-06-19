@@ -18,8 +18,8 @@ import org.bukkit.scheduler.BukkitRunnable;
 
 public class TestAnimation implements Animation {
     @Override
-    String getName() {
-      return "TEST";
+    public String getName() {
+        return "TEST";
     }
     @Override
     public void start(Player player, Location location, String c) {
