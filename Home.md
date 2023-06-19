@@ -3,6 +3,6 @@ Welcome to the DonateCaseAPI wiki!
 
 | Wiki index                                     |
 |------------------------------------------------|
-| [Example](./wiki/Example.MD)                   |
-| [Register events](./wiki/Events.MD)            |
-| [Register new animation](./wiki/Animations.MD) |
+| [Implementing DonateCase](Implementing-DonateCase)             |
+| [Register events](Register-animations)            |
+| [Register new animation](Register-events) |
